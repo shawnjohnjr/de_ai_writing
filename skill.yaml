@@ -1,0 +1,5 @@
+name: "de_ai_flavor_audit"
+title: "去 AI 味審稿（台灣繁中）"
+description: "Audit and rewrite Taiwan Traditional Chinese drafts for AI-flavored sentence patterns, structural tics and chatbot residue before chatting or publishing, without inventing facts."
+category: "Writing"
+include_in_prompt: true
